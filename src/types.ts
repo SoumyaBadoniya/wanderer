@@ -1,0 +1,3 @@
+export type Destination = { id:string; name:string; state:string; category:string; description:string; emoji:string; rating:number; tags:string[] };
+export type Adventure = { id:string; title:string; destinationId:string; level:string; duration:string; points:number; description:string; challenge:string; answer?:string; hint:string };
+export type UserProgress = { points:number; completed:string[]; displayName:string };
