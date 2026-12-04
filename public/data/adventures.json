@@ -1,0 +1,46 @@
+[
+  {
+    "id": "pune-fort-trail",
+    "title": "The Fort Explorer",
+    "destinationId": "pune",
+    "level": "Easy",
+    "duration": "2–3 hours",
+    "points": 250,
+    "description": "Solve clues inspired by Pune's historic gateways and fort stories.",
+    "challenge": "Which historic fort is closely associated with Chhatrapati Shivaji Maharaj and overlooks Pune?",
+    "hint": "Its name translates roughly to Lion Fort."
+  },
+  {
+    "id": "jaipur-colour-hunt",
+    "title": "Pink City Colour Hunt",
+    "destinationId": "jaipur",
+    "level": "Easy",
+    "duration": "1–2 hours",
+    "points": 200,
+    "description": "Spot details, patterns and stories hidden in Jaipur's old city.",
+    "challenge": "What is the dominant colour associated with Jaipur's historic old city?",
+    "hint": "It gives the city its famous nickname."
+  },
+  {
+    "id": "hampi-stone-stories",
+    "title": "Stones Tell Stories",
+    "destinationId": "hampi",
+    "level": "Moderate",
+    "duration": "3 hours",
+    "points": 350,
+    "description": "Decode clues from the monumental landscape of the Vijayanagara Empire.",
+    "challenge": "Which empire built the historic capital whose ruins are found at Hampi?",
+    "hint": "The empire shares its name with the capital city."
+  },
+  {
+    "id": "goa-coastal-quest",
+    "title": "Coastal Discovery",
+    "destinationId": "goa",
+    "level": "Easy",
+    "duration": "1–2 hours",
+    "points": 180,
+    "description": "A relaxed coastal quest to discover Goa's layered history.",
+    "challenge": "Which European power ruled Goa until 1961?",
+    "hint": "The language is still visible in some Goan surnames and architecture."
+  }
+]
