@@ -1,0 +1,86 @@
+[
+  {
+    "id": "pune",
+    "name": "Pune",
+    "state": "Maharashtra",
+    "category": "Heritage & Culture",
+    "description": "Explore forts, old-city lanes, gardens and a lively food scene.",
+    "emoji": "🏰",
+    "rating": 4.8,
+    "tags": [
+      "Forts",
+      "Food",
+      "Culture"
+    ]
+  },
+  {
+    "id": "jaipur",
+    "name": "Jaipur",
+    "state": "Rajasthan",
+    "category": "Royal Heritage",
+    "description": "Discover pink-hued streets, grand forts, colourful bazaars and local crafts.",
+    "emoji": "🕌",
+    "rating": 4.9,
+    "tags": [
+      "Palaces",
+      "Markets",
+      "Photography"
+    ]
+  },
+  {
+    "id": "goa",
+    "name": "Goa",
+    "state": "Goa",
+    "category": "Beaches & Nature",
+    "description": "Find quiet beaches, Portuguese-era neighbourhoods and coastal trails.",
+    "emoji": "🏖️",
+    "rating": 4.7,
+    "tags": [
+      "Beach",
+      "Nature",
+      "Food"
+    ]
+  },
+  {
+    "id": "hampi",
+    "name": "Hampi",
+    "state": "Karnataka",
+    "category": "Ancient Wonders",
+    "description": "Walk through a surreal landscape of boulders, temples and ruins.",
+    "emoji": "🛕",
+    "rating": 4.9,
+    "tags": [
+      "History",
+      "Temples",
+      "Adventure"
+    ]
+  },
+  {
+    "id": "udaipur",
+    "name": "Udaipur",
+    "state": "Rajasthan",
+    "category": "Lakes & Romance",
+    "description": "Enjoy lakeside views, historic architecture and sunset boat rides.",
+    "emoji": "🌅",
+    "rating": 4.8,
+    "tags": [
+      "Lakes",
+      "Heritage",
+      "Relax"
+    ]
+  },
+  {
+    "id": "rishikesh",
+    "name": "Rishikesh",
+    "state": "Uttarakhand",
+    "category": "Adventure & Wellness",
+    "description": "Experience riverfront walks, mountain air, rafting and yoga culture.",
+    "emoji": "🧗",
+    "rating": 4.8,
+    "tags": [
+      "Adventure",
+      "River",
+      "Wellness"
+    ]
+  }
+]
