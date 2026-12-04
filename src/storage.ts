@@ -26,7 +26,7 @@ export function saveAdminData(destinations: Destination[], adventures: Adventure
 export function exportAdminData(destinations: Destination[], adventures: Adventure[]) {
   const blob = new Blob([JSON.stringify({ destinations, adventures }, null, 2)], { type: "application/json" });
   const url = URL.createObjectURL(blob); const a = document.createElement("a");
-  a.href = url; a.download = "explorequest-content.json"; a.click(); URL.revokeObjectURL(url);
+  a.href = url; a.download = "wanderer-content.json"; a.click(); URL.revokeObjectURL(url);
 }
 export function importAdminData(file: File): Promise<{destinations:Destination[]; adventures:Adventure[]}> {
   return file.text().then(text => {
